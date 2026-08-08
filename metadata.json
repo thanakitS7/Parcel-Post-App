@@ -1,0 +1,7 @@
+{
+  "name": "Parcel Post",
+  "description": "Parcel Post - ระบบรับส่งพัสดุ พร้อมระบบสแกนและบันทึกข้อมูลออฟไลน์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

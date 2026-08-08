@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "558429873586",
+    "project_id": "parcel-post-c9753",
+    "storage_bucket": "parcel-post-c9753.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558429873586:android:4a62a280c43305d614f0ab",
+        "android_client_info": {
+          "package_name": "com.example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVtl5qPgNLgfjdpYLCBkVS7Qv16k5xirY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
